@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelBloom - Descubre tu próximo destino</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🌍 TravelBloom</div>
+    <ul class="nav-links">
+      <li><a href="#" id="homeLink">Inicio</a></li>
+      <li><a href="#" id="aboutLink">Acerca de Nosotros</a></li>
+      <li><a href="#" id="contactLink">Contáctanos</a></li>
+    </ul>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Buscar playa, templo o país..." />
+      <button id="searchBtn">Buscar</button>
+      <button id="clearBtn">Limpiar</button>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="page active">
+    <div class="hero">
+      <h1>Explora el mundo con <span>TravelBloom</span></h1>
+      <p>Encuentra las mejores playas, templos y destinos únicos alrededor del mundo.</p>
+    </div>
+    <div id="results" class="results-container"></div>
+    <div class="social-icons">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter" /></a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="page">
+    <h2>Sobre Nosotros</h2>
+    <p>En <strong>TravelBloom</strong> te ayudamos a descubrir lugares mágicos, planificar tus viajes y disfrutar de experiencias únicas. Nuestro equipo de exploradores y guías trabaja para ofrecerte las mejores recomendaciones de todo el mundo.</p>
+    <div class="team">
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Luis" />
+        <h3>Luis Fernández</h3>
+        <p>Fundador & CEO</p>
+      </div>
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/women/60.jpg" alt="Ana" />
+        <h3>Ana Torres</h3>
+        <p>Directora de Contenido</p>
+      </div>
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Carlos" />
+        <h3>Carlos Díaz</h3>
+        <p>Desarrollador Web</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="page">
+    <h2>Contáctanos</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Tu nombre" required />
+      <input type="email" id="email" placeholder="Tu correo electrónico" required />
+      <textarea id="message" placeholder="Escribe tu mensaje..." rows="5"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>
